@@ -1,0 +1,22 @@
+{
+  "name": "supply-chain-provenance",
+  "version": "1.0.0",
+  "description": "Portfolio version of an Ethereum supply-chain provenance system with two-step custody, document anchoring, and IoT monitoring",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "ui": "node server.js",
+    "iot": "hardhat run scripts/iot-simulator.js --network localhost"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@openzeppelin/contracts": "^5.1.0",
+    "chai": "^4.5.0",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17"
+  }
+}
